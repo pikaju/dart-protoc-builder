@@ -1,3 +1,8 @@
+## Unreleased
+
+- Allow `build` 5. It only breaks implementations of `BuildStep`, and
+  `ProtocBuilder` implements `Builder`.
+
 ## 0.6.1
 
 - Fix generated files being deleted by `build_runner` 2.16.1 and newer. protoc
